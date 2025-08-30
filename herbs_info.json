@@ -1,0 +1,304 @@
+{
+  "herbs": [
+    {
+      "name": "Alpinia Galanga (Rasna)",
+      "medicine_content": ["Galangin", "Alpinia", "Eugenol"],
+      "diseases_cured": ["Rheumatism", "Respiratory disorders", "Digestive issues"],
+      "age_restrictions": "Safe for adults; consult a doctor for children",
+      "gender_restrictions": "None",
+      "pregnant_use": "Consult a doctor",
+      "mode_of_use": ["Decoction", "Paste"],
+      "doses_per_day": "1-2 times"
+    },
+    {
+      "name": "Amaranthus Viridis (Arive-Dantu)",
+      "medicine_content": ["Amaranthine", "Rutin", "Beta-carotene"],
+      "diseases_cured": ["Digestive issues", "Skin problems", "Respiratory disorders"],
+      "age_restrictions": "None",
+      "gender_restrictions": "None",
+      "pregnant_use": "Safe",
+      "mode_of_use": ["Leaves in food", "Decoction"],
+      "doses_per_day": "As required in food"
+    },
+    {
+      "name": "Artocarpus Heterophyllus (Jackfruit)",
+      "medicine_content": ["Vitamin C", "Flavonoids", "Phytonutrients"],
+      "diseases_cured": ["Digestive issues", "Skin problems", "Immunity boosting"],
+      "age_restrictions": "None",
+      "gender_restrictions": "None",
+      "pregnant_use": "Safe",
+      "mode_of_use": ["Fruit consumption", "Seeds boiled or roasted"],
+      "doses_per_day": "As required"
+    },
+    {
+      "name": "Azadirachta Indica (Neem)",
+      "medicine_content": ["Nimbin", "Nimbidin", "Azadirachtin"],
+      "diseases_cured": ["Skin disorders", "Dental issues", "Liver problems"],
+      "age_restrictions": "Safe for all ages",
+      "gender_restrictions": "None",
+      "pregnant_use": "Avoid high doses",
+      "mode_of_use": ["Leaves", "Oil", "Decoction"],
+      "doses_per_day": "1-2 times"
+    },
+    {
+      "name": "Basella Alba (Basale)",
+      "medicine_content": ["Vitamins A", "C", "Iron", "Calcium"],
+      "diseases_cured": ["Anemia", "Digestive issues", "Skin problems"],
+      "age_restrictions": "None",
+      "gender_restrictions": "None",
+      "pregnant_use": "Safe",
+      "mode_of_use": ["Leaves in food", "Juice"],
+      "doses_per_day": "As required in food"
+    },
+    {
+      "name": "Brassica Juncea (Indian Mustard)",
+      "medicine_content": ["Glucosinolates", "Omega-3 fatty acids"],
+      "diseases_cured": ["Respiratory disorders", "Arthritis", "Digestive issues"],
+      "age_restrictions": "None",
+      "gender_restrictions": "None",
+      "pregnant_use": "Safe",
+      "mode_of_use": ["Seeds", "Oil"],
+      "doses_per_day": "1-2 times"
+    },
+    {
+      "name": "Carissa Carandas (Karanda)",
+      "medicine_content": ["Vitamin C", "Iron", "Antioxidants"],
+      "diseases_cured": ["Anemia", "Digestive issues", "Skin problems"],
+      "age_restrictions": "None",
+      "gender_restrictions": "None",
+      "pregnant_use": "Safe",
+      "mode_of_use": ["Fruit consumption"],
+      "doses_per_day": "As required"
+    },
+    {
+      "name": "Citrus Limon (Lemon)",
+      "medicine_content": ["Vitamin C", "Citric acid", "Flavonoids"],
+      "diseases_cured": ["Scurvy", "Digestive issues", "Skin problems"],
+      "age_restrictions": "None",
+      "gender_restrictions": "None",
+      "pregnant_use": "Safe",
+      "mode_of_use": ["Juice", "Peel"],
+      "doses_per_day": "As required"
+    },
+    {
+      "name": "Ficus Auriculata (Roxburgh fig)",
+      "medicine_content": ["Fiber", "Vitamins", "Antioxidants"],
+      "diseases_cured": ["Digestive issues", "Skin problems", "Anemia"],
+      "age_restrictions": "None",
+      "gender_restrictions": "None",
+      "pregnant_use": "Safe",
+      "mode_of_use": ["Fruit consumption"],
+      "doses_per_day": "As required"
+    },
+    {
+      "name": "Ficus Religiosa (Peepal Tree)",
+      "medicine_content": ["Tannins", "Saponins", "Flavonoids"],
+      "diseases_cured": ["Asthma", "Diabetes", "Skin disorders"],
+      "age_restrictions": "None",
+      "gender_restrictions": "None",
+      "pregnant_use": "Consult a doctor",
+      "mode_of_use": ["Bark", "Leaves", "Fruit"],
+      "doses_per_day": "1-2 times"
+    },
+    {
+      "name": "Hibiscus Rosa-sinensis",
+      "medicine_content": ["Flavonoids", "Antioxidants", "Vitamin C"],
+      "diseases_cured": ["High blood pressure", "Menstrual disorders", "Skin problems"],
+      "age_restrictions": "None",
+      "gender_restrictions": "None",
+      "pregnant_use": "Consult a doctor",
+      "mode_of_use": ["Flowers", "Leaves", "Tea"],
+      "doses_per_day": "1-2 times"
+    },
+    {
+      "name": "Jasminum (Jasmine)",
+      "medicine_content": ["Alkaloids", "Flavonoids", "Saponins"],
+      "diseases_cured": ["Stress", "Skin problems", "Respiratory issues"],
+      "age_restrictions": "None",
+      "gender_restrictions": "None",
+      "pregnant_use": "Safe",
+      "mode_of_use": ["Flowers", "Tea"],
+      "doses_per_day": "1-2 times"
+    },
+    {
+      "name": "Mangifera Indica (Mango)",
+      "medicine_content": ["Vitamin C", "Carotenoids", "Polyphenols"],
+      "diseases_cured": ["Digestive issues", "Skin problems", "Immunity boosting"],
+      "age_restrictions": "None",
+      "gender_restrictions": "None",
+      "pregnant_use": "Safe",
+      "mode_of_use": ["Fruit", "Leaves"],
+      "doses_per_day": "As required"
+    },
+    {
+      "name": "Mentha (Mint)",
+      "medicine_content": ["Menthol", "Rosmarinic acid", "Flavonoids"],
+      "diseases_cured": ["Digestive issues", "Respiratory problems", "Headaches"],
+      "age_restrictions": "None",
+      "gender_restrictions": "None",
+      "pregnant_use": "Safe",
+      "mode_of_use": ["Leaves", "Oil", "Tea"],
+      "doses_per_day": "1-2 times"
+    },
+    {
+      "name": "Moringa Oleifera (Drumstick)",
+      "medicine_content": ["Vitamins", "Minerals", "Antioxidants"],
+      "diseases_cured": ["Malnutrition", "Inflammation", "Digestive issues"],
+      "age_restrictions": "None",
+      "gender_restrictions": "None",
+      "pregnant_use": "Consult a doctor",
+      "mode_of_use": ["Leaves", "Seeds", "Powder"],
+      "doses_per_day": "1-2 times"
+    },
+    {
+      "name": "Muntingia Calabura (Jamaica Cherry-Gasagase)",
+      "medicine_content": ["Flavonoids", "Vitamin C", "Antioxidants"],
+      "diseases_cured": ["Fever", "Pain", "Respiratory issues"],
+      "age_restrictions": "None",
+      "gender_restrictions": "None",
+      "pregnant_use": "Safe",
+      "mode_of_use": ["Fruit", "Leaves", "Decoction"],
+      "doses_per_day": "As required"
+    },
+    {
+      "name": "Murraya Koenigii (Curry)",
+      "medicine_content": ["Carbazole alkaloids", "Vitamins", "Antioxidants"],
+      "diseases_cured": ["Diabetes", "Digestive issues", "Skin problems"],
+      "age_restrictions": "None",
+      "gender_restrictions": "None",
+      "pregnant_use": "Safe",
+      "mode_of_use": ["Leaves in food", "Decoction"],
+      "doses_per_day": "As required in food"
+    },
+    {
+      "name": "Nerium Oleander (Oleander)",
+      "medicine_content": ["Oleandrin", "Nerioside", "Folinerin"],
+      "diseases_cured": ["Cancer (under research)", "Heart conditions"],
+      "age_restrictions": "Consult a doctor (toxic in high doses)",
+      "gender_restrictions": "None",
+      "pregnant_use": "Avoid",
+      "mode_of_use": ["Consult a doctor (toxic)"],
+      "doses_per_day": "Consult a doctor"
+    },
+    {
+      "name": "Nyctanthes Arbor-tristis (Parijata)",
+      "medicine_content": ["Flavonoids", "Glycosides", "Tannins"],
+      "diseases_cured": ["Arthritis", "Fever", "Digestive issues"],
+      "age_restrictions": "None",
+      "gender_restrictions": "None",
+      "pregnant_use": "Safe",
+      "mode_of_use": ["Leaves", "Flowers", "Decoction"],
+      "doses_per_day": "1-2 times"
+    },
+    {
+      "name": "Ocimum Tenuiflorum (Tulsi)",
+      "medicine_content": ["Eugenol", "Rosmarinic acid", "Ursolic acid"],
+      "diseases_cured": ["Respiratory issues", "Stress", "Skin problems"],
+      "age_restrictions": "None",
+      "gender_restrictions": "None",
+      "pregnant_use": "Safe",
+      "mode_of_use": ["Leaves", "Tea", "Oil"],
+      "doses_per_day": "1-2 times"
+    },
+    {
+      "name": "Piper Betle (Betel)",
+      "medicine_content": ["Chavicol", "Eugenol", "Terpene"],
+      "diseases_cured": ["Digestive issues", "Oral health", "Respiratory issues"],
+      "age_restrictions": "None",
+      "gender_restrictions": "None",
+      "pregnant_use": "Consult a doctor",
+      "mode_of_use": ["Leaves", "Paste"],
+      "doses_per_day": "1-2 times"
+    },
+    {
+      "name": "Plectranthus Amboinicus (Mexican Mint)",
+      "medicine_content": ["Carvacrol", "Thymol", "Eugenol"],
+      "diseases_cured": ["Respiratory issues", "Digestive problems", "Skin issues"],
+      "age_restrictions": "None",
+      "gender_restrictions": "None",
+      "pregnant_use": "Safe",
+      "mode_of_use": ["Leaves", "Tea"],
+      "doses_per_day": "1-2 times"
+    },
+    {
+      "name": "Pongamia Pinnata (Indian Beech)",
+      "medicine_content": ["Karanjin", "Pongamol", "Flavonoids"],
+      "diseases_cured": ["Skin diseases", "Wounds", "Liver problems"],
+      "age_restrictions": "None",
+      "gender_restrictions": "None",
+      "pregnant_use": "Consult a doctor",
+      "mode_of_use": ["Oil", "Decoction"],
+      "doses_per_day": "1-2 times"
+    },
+    {
+      "name": "Psidium Guajava (Guava)",
+      "medicine_content": ["Vitamin C", "Fiber", "Antioxidants"],
+      "diseases_cured": ["Digestive issues", "Diabetes", "Respiratory problems"],
+      "age_restrictions": "None",
+      "gender_restrictions": "None",
+      "pregnant_use": "Safe",
+      "mode_of_use": ["Fruit", "Leaves", "Juice"],
+      "doses_per_day": "As required"
+    },
+    {
+      "name": "Punica Granatum (Pomegranate)",
+      "medicine_content": ["Punicalagins", "Vitamin C", "Antioxidants"],
+      "diseases_cured": ["Heart disease", "Cancer (under research)", "Digestive issues"],
+      "age_restrictions": "None",
+      "gender_restrictions": "None",
+      "pregnant_use": "Safe",
+      "mode_of_use": ["Fruit", "Juice", "Seeds"],
+      "doses_per_day": "As required"
+    },
+    {
+      "name": "Santalum Album (Sandalwood)",
+      "medicine_content": ["Alpha-santalol", "Beta-santalol", "Santalic acid"],
+      "diseases_cured": ["Skin issues", "Stress", "Inflammation"],
+      "age_restrictions": "None",
+      "gender_restrictions": "None",
+      "pregnant_use": "Safe",
+      "mode_of_use": ["Oil", "Paste", "Powder"],
+      "doses_per_day": "1-2 times"
+    },
+    {
+      "name": "Syzygium Cumini (Jamun)",
+      "medicine_content": ["Anthocyanins", "Ellagic acid", "Flavonoids"],
+      "diseases_cured": ["Diabetes", "Digestive issues", "Skin problems"],
+      "age_restrictions": "None",
+      "gender_restrictions": "None",
+      "pregnant_use": "Safe",
+      "mode_of_use": ["Fruit", "Leaves", "Juice"],
+      "doses_per_day": "As required"
+    },
+    {
+      "name": "Syzygium Jambos (Rose Apple)",
+      "medicine_content": ["Vitamin C", "Antioxidants", "Fiber"],
+      "diseases_cured": ["Digestive issues", "Diabetes", "Respiratory problems"],
+      "age_restrictions": "None",
+      "gender_restrictions": "None",
+      "pregnant_use": "Safe",
+      "mode_of_use": ["Fruit", "Leaves", "Juice"],
+      "doses_per_day": "As required"
+    },
+    {
+      "name": "Tabernaemontana Divaricata (Crape Jasmine)",
+      "medicine_content": ["Alkaloids", "Terpenoids", "Flavonoids"],
+      "diseases_cured": ["Fever", "Pain", "Inflammation"],
+      "age_restrictions": "None",
+      "gender_restrictions": "None",
+      "pregnant_use": "Consult a doctor",
+      "mode_of_use": ["Leaves", "Flowers", "Decoction"],
+      "doses_per_day": "1-2 times"
+    },
+    {
+      "name": "Trigonella Foenum-graecum (Fenugreek)",
+      "medicine_content": ["Saponins", "Fiber", "Proteins"],
+      "diseases_cured": ["Diabetes", "Digestive issues", "Inflammation"],
+      "age_restrictions": "None",
+      "gender_restrictions": "None",
+      "pregnant_use": "Safe",
+      "mode_of_use": ["Seeds", "Leaves"],
+      "doses_per_day": "1-2 times"
+    }
+  ]
+}
